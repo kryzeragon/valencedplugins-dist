@@ -7,7 +7,7 @@ Plugins for [Valenced](https://github.com/Valenced/valenced), the Discord mobile
 In Discord: **Settings → Valenced → Plugins → Repositories**, add:
 
 ```
-https://raw.githubusercontent.com/kryzeragon/valencedplugins-dist/main
+https://raw.githubusercontent.com/kryzeragon/valencedplugins-dist/main/index.json
 ```
 
 ## Plugins
