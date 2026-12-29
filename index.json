@@ -1,0 +1,58 @@
+{
+  "format": 1,
+  "name": "kryzeragon's plugins",
+  "description": "Sticker & Emoji Saver, Random File Names and more.",
+  "plugins": {
+    "kryzeragon.random-file-names": {
+      "name": "Random File Names",
+      "description": "Gives files you upload a random 10-character name. Tap a file in the chat bar to turn it off for that file.",
+      "author": "kryzeragon",
+      "icon": "FileIcon",
+      "channels": {
+        "latest": "1.1.0"
+      },
+      "versions": {
+        "1.1.0": {
+          "url": "https://raw.githubusercontent.com/kryzeragon/valencedplugins-dist/main/plugins/kryzeragon.random-file-names@1.1.0.zip",
+          "sha256": "aaa48a619cadf3b7608b7720808e8c33d8db2a5087c4a4bf697d27f80ed70006",
+          "size": 2308,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "kryzeragon.sticker-emoji-saver": {
+      "name": "Sticker & Emoji Saver",
+      "description": "Long-press a message to save its stickers and custom emojis to your gallery.",
+      "author": "kryzeragon",
+      "icon": "DownloadIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://raw.githubusercontent.com/kryzeragon/valencedplugins-dist/main/plugins/kryzeragon.sticker-emoji-saver@1.0.1.zip",
+          "sha256": "e3236e5cc93e38cad5ce6699c1e2f53e829e33bbd10bc26421568a22fd83712a",
+          "size": 2616,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "dev.tralwdwd.action-sheet-patcher": {
+              "version": ">=1.0.0"
+            }
+          }
+        }
+      }
+    }
+  }
+}
